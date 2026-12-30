@@ -1,4 +1,4 @@
-const CACHE = 'dianas-table-app-v4';
+const CACHE = 'dianas-table-app-v5';
 const ASSETS = [
   "./",
   "./index.html",
